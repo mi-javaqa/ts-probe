@@ -1,0 +1,21 @@
+/node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/allure-results/
+/allure-report/
+/artifacts/
+/.vscode/
+/.rules/
+/.sauce/
+/dist/
+/docs/
+/reports/
+
+# Playwright
+node_modules/
